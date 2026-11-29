@@ -1,0 +1,18 @@
+# Build + deps
+contracts/out/
+contracts/cache/
+contracts/lib/
+agent/.venv/
+agent/__pycache__/
+dashboard/__pycache__/
+*.pyc
+
+# Runtime state (regenerated)
+agent/state.json
+agent/commands.json
+
+# Secrets — NEVER commit
+*.key
+.env
+.env.*
+!.env.example
